@@ -1,0 +1,10 @@
+Project: Smart Dustbin with Ultrasonic Sensor and Servo
+Platform: Arduino UNO
+Sensor: Ultrasonic sensor
+Actuator: Servo motor
+TRIG: D5
+ECHO: D6
+Servo signal: D9
+Detection threshold in source: 20 cm
+Open duration in source: 3500 ms
+Close delay in source: 1500 ms
